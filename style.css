@@ -1,0 +1,514 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+header,
+nav ul,
+nav ul li:last-child div,
+.lang,
+section.Building,
+.Service_overview,
+.Learn_Technologies {
+  display: flex;
+  align-items: center;
+
+}
+
+li {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: #202124;
+}
+
+body {
+  font-family: "Googlr Sans", sans-serif;
+  color: #202124;
+}
+
+header {
+  gap: 50px;
+
+}
+
+header li {
+  padding: 10px 20px;
+  font-size: 14px;
+
+}
+
+header li a {
+  color: #5B5E63;
+
+}
+
+nav ul li:last-child {
+  margin-left: 88px;
+
+}
+
+ul li:last-child div {
+  gap: 10px;
+  border: 0px;
+  border-radius: 27px;
+  color: #5f6368;
+  background-color: #f5f6f7;
+  padding: 6px 8px;
+
+}
+
+ul li:last-child input {
+  border: none;
+  font-size: 14px;
+  background-color: #f5f6f7;
+
+}
+
+.lang {
+  gap: 5px;
+  font-size: 16px;
+  margin-right: px;
+}
+
+.lang_logo {
+  margin-top: 4px;
+
+}
+
+.lang a {
+  font-weight: 600px;
+  font-size: 16px;
+  color: #5B5E63;
+}
+
+.sign-up a {
+  color: #5B5E63;
+}
+
+.Guidance_header {
+  color: #ffff;
+  background-color: #1A73E8;
+  padding: 26px 24px;
+  font-size: 14px;
+}
+
+.Modern_header {
+  background-color: #E8F0FE;
+  color: #303f9f;
+  font-size: 14px;
+  padding: 20px 24px;
+}
+
+.Modern_header span {
+  font-weight: 700;
+}
+
+
+.centralize_content {
+  max-width: 1184px;
+  width: 100%;
+  margin: 40px auto;
+}
+
+
+section.Building {
+  color: #202124;
+  gap: 24px;
+  padding: 36px 0px;
+}
+
+section.Building h2 {
+  font-size: 64px;
+  font-weight: 700px;
+  margin-bottom: 32px;
+}
+
+section.Building p {
+  font-size: 20px;
+}
+
+.box_photo_container {
+  width: 550px;
+  height: 299px;
+}
+
+.box_photo_container img {
+  width: 100%;
+}
+
+
+.Technologies,
+.Keep_up,
+.CSS_UI,
+.Progressive,
+.Payment_identity,
+.Newsletter {
+  background-color: #f5f6f7;
+  padding-top: 15px;
+}
+
+
+.Explore,
+.Learn_Web div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.Explore h2,
+.Learn_Web h2,
+.Keep_up .centralize_content h3 {
+  width: 1000px;
+  background-color: #f5f6f7;
+  font-size: 48px;
+
+}
+
+.Explore+p,
+.Learn_Web p,
+.Keep_up .centralize_content P {
+  width: 800px;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.Technologies .Track {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 40PX;
+
+}
+
+.Technologies .Track div {
+  margin: 0px 30px;
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  background-color: #ffff;
+
+  border-radius: 25px;
+  padding: 30px;
+
+}
+
+.Technologies h4 {
+  font-size: 30px;
+  text-align: center;
+}
+
+.Technologies button,
+.Explore button,
+.Learn_Web button,
+.Keep_up .centralize_content button,
+.grid_section button {
+  height: 44px;
+  border: 2px solid #1A73e8;
+  border-radius: 27px;
+  padding: 10px 30px;
+
+}
+
+.Service_overview,
+.Learn_Technologies {
+  gap: 20px;
+  padding: 40px 0px;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+
+.Service_overview>div,
+.Learn_Technologies>div {
+  padding: 60px 35px;
+  background-color: #f5f6f7;
+  border-radius: 25px;
+}
+
+.Service_overview .img_container,
+.Learn_Technologies .img_container {
+  width: 308px;
+  height: 200px;
+  border: none;
+  margin-bottom: 40px;
+
+}
+
+.Service_overview .img_container img,
+.Learn_Technologies .img_container img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.Service_overview>div h3,
+.Learn_Technologies>div h3 {
+  font-size: 32px;
+  margin-bottom: 32px;
+
+}
+
+
+.Service_overview>div p,
+.Learn_Technologies>div p,
+.Technologies .centralize_content>div:nth-child(2) p {
+  font-size: 16px;
+  margin-bottom: 44px;
+  text-align: center;
+}
+
+.Service_overview>div button,
+.Learn_Technologies>div button {
+  border: 2px solid #1A73e8;
+  border-radius: 27px;
+  padding: 10px 30px;
+  margin: 0px 60px;
+}
+
+.Service_overview>div button a,
+.Learn_Technologies>div button a,
+.Technologies button a,
+.Explore button a,
+.Learn_Web a,
+.Keep_up .centralize_content a,
+.grid_section button {
+  font-size: 18px;
+  font-weight: 700px;
+  color: #1A73e8;
+}
+
+.Learn_Web h2 {
+  background-color: #ffff;
+  margin-bottom: 20px;
+}
+
+.Learn_Technologies>div span {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  color: #1A73E8;
+  padding: 10px;
+}
+
+.Technologies h4,
+.Learn_Technologies>div h3 {
+  margin: 20px 50px;
+}
+
+.Learn_Technologies>div:nth-child(3) h3 {
+  margin: 25px 25px;
+}
+
+.Learn_Technologies>div p {
+  margin: px;
+}
+
+
+
+
+.Keep_up .centralize_content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.Keep_up .centralize_content h3 {
+  margin-top: 0px;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.Keep_up .centralize_content button {
+  margin: 30px 400px;
+}
+
+.grid_section,
+.grid_section>div:nth-child(2) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.grid_section {
+  gap: 0px
+}
+
+.grid_section h2 {
+  font-size: 32px;
+  font-weight: 700px;
+  margin-bottom: 16px;
+}
+
+.grid_section>div:first-child {
+  width: 390px;
+  margin-right: 0px;
+}
+
+.grid_section>div:first-child p {
+  font-size: 24px;
+}
+
+
+
+.grid_section>div:nth-child(2) a,
+.grid_section>div:first-child p {
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+
+
+.grid_section>div:nth-child(2) p {
+  font-size: 16px;
+  margin-top: 16px;
+}
+
+
+
+.Newsletter_heading,
+form {
+  max-width: 600px;
+  width: 100%;
+  margin: 15px auto;
+
+}
+
+.Newsletter_heading h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.Newsletter_heading p {
+  font-size: 20px;
+}
+
+form {
+  max-width: 650px;
+  padding: 20px 0px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form-row div {
+  display: flex;
+  flex-direction: column;
+  margin-right: 15px;
+
+}
+
+#first-name,
+#last-name {
+  width: 310px;
+}
+
+.form-group label {
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  margin-top: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+  border: none;
+  background-color: #ffff;
+  width: 100%;
+  font-size: 18px;
+}
+
+.form-group select {
+  background-color: #e4e8ec;
+  ;
+}
+
+.disclaimer,
+.checkbox-group,
+.recaptcha-placeholder {
+  margin-top: 30px;
+  font-size: 18px;
+}
+
+.checkbox-group {
+  display: block;
+  align-items: center;
+}
+
+.checkbox-group input,
+.recaptcha-placeholder input {
+  height: 20px;
+  width: 20px;
+  display: inline;
+}
+
+.checkbox-group a {
+  color: #1a73e8;
+}
+
+.recaptcha-placeholder,
+.submit.btn {
+  max-width: 250px;
+  width: 100%;
+  padding: 15px;
+  margin: 30px auto;
+  border: 1px solid rgb(155, 151, 151);
+
+}
+
+.recaptcha-placeholder {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.recaptcha-brand {
+  font-size: 12px;
+}
+
+.submit-btn {
+  color: #1a73e8;
+  display: inline-block;
+  padding: 10px;
+  margin-left: 280px;
+  font-size: 20px;
+
+}
+
+
+
+.footer-top,
+.footer-bottom {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 0px 15px;
+  font-size: 14px;
+}
+
+.footer-top {
+  border-bottom: 1px solid rgb(197, 194, 194);
+}
+
+.footer-brand {
+  width: 600px;
+}
+
+.footer-brand img,
+.footer-column h3 {
+  margin-bottom: 18px;
+}
+
+footer li {
+  margin-bottom: 8px;
+}
+
+footer button span {
+  margin-top: 0px;
+}
