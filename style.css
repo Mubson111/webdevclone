@@ -32,6 +32,9 @@ body {
 
 header {
   gap: 50px;
+  position: sticky;
+  top: 0px;
+  background-color: #ffff;
 
 }
 
